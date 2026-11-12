@@ -4347,6 +4347,12 @@
       "date": "2026-11-04",
       "is_mobile": false,
       "id": 1203
+    },
+    "李在昌": {
+      "url": "https://www.facebook.com/reel/4665483570389157",
+      "date": "2026-11-08",
+      "is_mobile": true,
+      "id": 1219
     }
   },
   "17711004": {
@@ -8767,6 +8773,14 @@
       "date": "2026-11-07",
       "is_mobile": false,
       "id": 1216
+    }
+  },
+  "110791899": {
+    "Cyter867": {
+      "url": "https://www.youtube.com/watch?v=5u3l2f0BIAE",
+      "date": "2026-11-10",
+      "is_mobile": false,
+      "id": 1218
     }
   }
 }
