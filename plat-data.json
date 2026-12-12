@@ -29,14 +29,6 @@
       "99978783"
     ],
     [
-      "The Tower XXII",
-      "97692058"
-    ],
-    [
-      "Dungeon Treasures",
-      "102010719"
-    ],
-    [
       "ECSTASIS",
       "108103482"
     ],
@@ -158,6 +150,16 @@
     ]
   ],
   "legacy": [
+    {
+      "level": "The Tower XXII",
+      "id": "97692058",
+      "publisher": "o1iv3"
+    },
+    {
+      "level": "Dungeon Treasures",
+      "id": "102010719",
+      "publisher": "Astronaut21"
+    },
     {
       "level": "The SMR Collection",
       "id": "114333632",
