@@ -347,10 +347,10 @@ function listPlayers(players) {
 function loadDetails(dID) {
     let lvl = levels[dID - 1];
     $.ajax({
-        url: "https://api.aredl.net/v2/api/users/" + lvl.publisher,
+        url: "https://api.aredl.net/v2/api/classic/levels/" + lvl.id,
         type: "GET",
         success: function(data) {
-            let publisher = data.global_name;
+            let publisher = data.publisher.global_name;
             // level name color
             if (lvl.placement <= 50) {
                 var color = "--text-list-top";
